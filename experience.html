@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience & Education — Jove Njotoatmodjo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Page-specific styles: the sticky side column + the click-to-open role
+       accordions live only on this page, so their CSS sits here. -->
+  <style>
+    /* two-column layout: sticky info on the left, roles scroll on the right */
+    .exp-layout { display: grid; grid-template-columns: 290px 1fr; gap: 56px; align-items: stretch; }
+    .exp-aside-inner { position: sticky; top: 120px; }
+    .exp-mini-photo { width: 120px; height: 120px; object-fit: cover; border-radius: var(--radius); display: block; margin-bottom: 4px; }
+    .exp-aside-name { font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margin: 16px 0 8px; }
+    .exp-aside-title { color: var(--muted); font-size: 0.98rem; margin-bottom: 22px; }
+    .exp-main { min-width: 0; }
+    .exp-main .section-intro { margin-top: 0; }
+
+    .entry > div { flex: 1; min-width: 0; }
+
+    /* each role is a native <details> element = click to open/close, no JS */
+    details.role { border-top: 1px solid var(--line); }
+    details.role:first-of-type { border-top: none; }
+    .roles { gap: 0; }
+
+    .role-summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 16px 0;
+    }
+    .role-summary::-webkit-details-marker { display: none; }
+    .role-head { display: flex; flex-direction: column; gap: 3px; }
+    .role-summary:hover .entry-role { color: var(--accent-color); }
+
+    /* the round + button that turns into an × when open */
+    .role-toggle {
+      flex-shrink: 0;
+      width: 30px; height: 30px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid; place-items: center;
+      font-size: 1.2rem; line-height: 1;
+      color: var(--ink);
+      transition: transform 0.25s ease, background 0.2s ease, color 0.2s ease;
+    }
+    details[open] .role-toggle { transform: rotate(45deg); background: var(--ink); color: #fff; }
+
+    .role-body { padding: 2px 0 20px; }
+    .role-body .points { margin-top: 0; }
+
+    @media (max-width: 900px) {
+      .exp-layout { grid-template-columns: 1fr; gap: 28px; }
+      .exp-aside-inner { position: static; }
+      .exp-mini-photo { width: 96px; height: 96px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Jove Njotoatmodjo</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="experience.html" class="active">Experience</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.linkedin.com/in/jove-n-2739461a4/" class="pill" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="container exp-layout">
+
+    <!-- ===== STICKY LEFT COLUMN ===== -->
+    <aside class="exp-aside">
+      <div class="exp-aside-inner">
+        <img class="exp-mini-photo" src="profile.jpg" alt="Jove Njotoatmodjo">
+        <p class="label">/ Experience</p>
+        <h1 class="exp-aside-name">Jove Njotoatmodjo</h1>
+        <p class="exp-aside-title">Private Investing &amp; Financial Due Diligence Analyst</p>
+        <a class="btn-link ghost" href="contact.html">Get in touch</a>
+      </div>
+    </aside>
+
+    <!-- ===== SCROLLING MAIN COLUMN ===== -->
+    <div class="exp-main">
+      <p class="section-intro fade-up">
+        Experience across financial due diligence, strategy, and operations &mdash;
+        from Chicago-based DPO&amp;Co to roles in Surabaya and Shanghai. Click any role
+        to read the full details.
+      </p>
+
+      <!-- DPO&Co: one company, two roles (each click-to-open) -->
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">DP</span><img src="https://www.google.com/s2/favicons?sz=128&amp;domain=dpoandco.com" alt="DPO&amp;Co logo" onerror="this.remove()"></span>
+        <div>
+          <p class="entry-company">DPO&amp;Co. — DPO Consulting and Investing, LLC &middot; Chicago, Illinois &middot; Remote</p>
+          <div class="roles">
+            <details class="role">
+              <summary class="role-summary">
+                <span class="role-head">
+                  <span class="entry-role">Private Investing &amp; Transaction Advisory Analyst</span>
+                  <span class="entry-date">FEB 2025 — PRESENT &middot; FULL-TIME &middot; 1 YR 5 MOS</span>
+                </span>
+                <span class="role-toggle">+</span>
+              </summary>
+              <div class="role-body">
+                <ul class="points">
+                  <li>Assisted in pre- and post-close financial due diligence for in-house acquisitions across 20 HVAC &amp; MEP businesses, representing ~$300M in aggregate revenue.</li>
+                  <li>Assisted in pre-acquisition buy/sell-side financial due diligence for private equity firms and private investors across industries, including online marketing agencies, sports &amp; entertainment, and pharmaceutical.</li>
+                  <li>Oversaw early acquisition processes including deal sourcing, web-scrape building, and pipeline management.</li>
+                  <li>Supported strategy consulting projects with market research, competitive landscape, and M&amp;A potential for private equity clients across industries, including cosmetology (education), general construction (restoration), roofing, and critical infrastructure.</li>
+                </ul>
+                <p class="entry-note"><strong>Skills:</strong> Quality of Earnings, Due Diligence (+2 more).</p>
+              </div>
+            </details>
+
+            <details class="role">
+              <summary class="role-summary">
+                <span class="role-head">
+                  <span class="entry-role">Junior Analyst</span>
+                  <span class="entry-date">OCT 2024 — FEB 2025 &middot; 5 MOS</span>
+                </span>
+                <span class="role-toggle">+</span>
+              </summary>
+              <div class="role-body">
+                <p class="entry-note">Supported analyst workstreams across diligence and research ahead of the transaction advisory role.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jess Residence -->
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">JR</span></span>
+        <div>
+          <details class="role">
+            <summary class="role-summary">
+              <span class="role-head">
+                <span class="entry-role">Project Strategy Management &amp; Operations Team</span>
+                <span class="entry-org">Jess Residence (PT. Wijaya Sentosa Prima)</span>
+                <span class="entry-date">JUL 2023 — JUL 2024 &middot; SURABAYA, INDONESIA</span>
+              </span>
+              <span class="role-toggle">+</span>
+            </summary>
+            <div class="role-body">
+              <ul class="points">
+                <li>Analyzed current strategies and recommended changes, monitoring the effectiveness of existing approaches.</li>
+                <li>Identified and assessed risks and opportunities, proposing solutions to avoid unnecessary risk and capture upside.</li>
+                <li>Maintained relationships with key stakeholders including teammates, senior management, and government officials.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- FCT Concierge -->
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">FC</span></span>
+        <div>
+          <details class="role">
+            <summary class="role-summary">
+              <span class="role-head">
+                <span class="entry-role">Executive Assistant &amp; Strategy Team Intern</span>
+                <span class="entry-org">FCT Concierge Technology Company</span>
+                <span class="entry-date">MAR 2021 — JUN 2021 &middot; SHANGHAI, CHINA (REMOTE)</span>
+              </span>
+              <span class="role-toggle">+</span>
+            </summary>
+            <div class="role-body">
+              <ul class="points">
+                <li>Assisted senior management in redesigning the website interface for the company rebranding.</li>
+                <li>Managed a team of 5 interns to build a social-media marketing campaign.</li>
+                <li>Presented recommendations to executive officers on operating more effectively.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Children Intelligent Training Center -->
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">CI</span></span>
+        <div>
+          <details class="role">
+            <summary class="role-summary">
+              <span class="role-head">
+                <span class="entry-role">Human Resource Intern</span>
+                <span class="entry-org">上海青聪泉 Children Intelligent Training Center</span>
+                <span class="entry-date">JUN 2020 — DEC 2020 &middot; SHANGHAI, CHINA</span>
+              </span>
+              <span class="role-toggle">+</span>
+            </summary>
+            <div class="role-body">
+              <ul class="points">
+                <li>Led a team of 3 interns analyzing the causes of high employee turnover and proposed plausible solutions.</li>
+                <li>Interviewed over 20 employees to gather human resource data.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- EDUCATION (always visible) -->
+      <h2 class="subhead reveal">Education</h2>
+
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">UB</span><img src="https://www.google.com/s2/favicons?sz=128&amp;domain=ub.ac.id" alt="University of Brawijaya logo" onerror="this.remove()"></span>
+        <div>
+          <p class="entry-date">AUG 2021 — JUN 2024</p>
+          <h3 class="entry-role">B.A. in Business Management, Strategic Management</h3>
+          <p class="entry-org">University of Brawijaya</p>
+          <p class="entry-note">Cumulative GPA of 3.99 / 4.00.</p>
+        </div>
+      </div>
+
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">EC</span><img src="logo-ecnu.png" alt="East China Normal University logo" onerror="this.remove()"></span>
+        <div>
+          <p class="entry-date">SEP 2019 — JUL 2021</p>
+          <h3 class="entry-role">Business Administration</h3>
+          <p class="entry-org">East China Normal University</p>
+        </div>
+      </div>
+
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">CH</span><img src="logo-citahati.png" alt="Cita Hati logo" onerror="this.remove()"></span>
+        <div>
+          <p class="entry-date">2016 — 2019</p>
+          <h3 class="entry-role">High School Diploma, Business</h3>
+          <p class="entry-org">Cita Hati Christian School — West Campus</p>
+          <p class="entry-note">Perfect score in English (UNAS).</p>
+        </div>
+      </div>
+
+      <div class="entry reveal">
+        <span class="logo-chip"><span class="mono">SP</span><img src="logo-spins.png" alt="Spins International School logo" onerror="this.remove()"></span>
+        <div>
+          <p class="entry-date">2014 — 2016</p>
+          <h3 class="entry-role">Junior High Diploma</h3>
+          <p class="entry-org">Spins International School</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Jove Njotoatmodjo</p>
+      <p><a href="index.html">&larr; Back to home</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
